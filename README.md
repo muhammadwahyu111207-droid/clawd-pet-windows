@@ -4,6 +4,11 @@
 
 An interactive pixel desktop pet app for Windows featuring **16 unique characters**, retro pixel speech bubbles, free 2D roaming, and synced real meme/anime sound effects.
 
+## Quick Download (No Python Required)
+1. Open the [**Releases**](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/latest) page.
+2. Download **`ClawdPetIndonesia.exe`**.
+3. Double-click to run! *(If Windows SmartScreen shows "Windows protected your PC" because the app is unsigned, click **More info → Run anyway**.)*
+
 ## Unique Characters (16 Roles)
 - **Presiden** — full ~26.7s speech with podium, Merah-Putih flag, and synced subtitles.
 - **Mayor Ucup** & **Paspampres** — always escorting and flanking Presiden on the left and right.
@@ -19,13 +24,11 @@ An interactive pixel desktop pet app for Windows featuring **16 unique character
 - Cross-window audio turn lock so voice lines and sound effects never overlap.
 - Zero duplicate active roles and zero external dependencies (pure Python 3.12 standard library).
 
-## How to Run
-1. Make sure **Python 3.12** is installed on Windows.
-2. Double-click `Jalankan-Clawd-Laptop.bat` (or run `pythonw clawd_pet.py`).
-3. Right-click any character to add new roles, adjust shared volume, or trigger special actions.
-4. Click and drag any character to move or gently toss them across your desktop.
-
 ## Controls Overview
 - **Left-click** — triggers the character's signature action (dance, gallon throw, Time Stop, etc.).
 - **Drag & drop** — repositions or lightly launches a character.
-- **Right-click** — opens the role menu, volume slider presets (`0%–100%`), size options, and special triggers (**Mulai Pidato!** on Presiden, **Mulai Tarung!** on Jotaro/DIO).
+- **Right-click** — opens the role menu, volume presets (`0%–100%`), size options, and special triggers (**Mulai Pidato!** on Presiden, **Mulai Tarung!** on Jotaro/DIO).
+
+## Run from Source (Optional)
+1. Install **Python 3.12** on Windows.
+2. Double-click `Jalankan-Clawd-Laptop.bat` (or run `pythonw clawd_pet.py`).

@@ -38,23 +38,24 @@ BUBBLE_THEMES = {
 PEER_DIR = os.path.join(tempfile.gettempdir(), "clawd_pet_peers")
 VOL_FILE = os.path.join(PEER_DIR, "volume.conf")
 AUDIO_LOCK_FILE = os.path.join(PEER_DIR, "audio.lock")
-ITB_SFX_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "itb_tante.wav")
-REZA_GILA_SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reza_gila.wav")
-REZA_5K_SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reza_5k.wav")
-JOTARO_SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "jotaro_zawarudo.wav")
-DIO_CLASH_SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dio_clash.wav")
-DIO_TS_SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dio_zawarudo.wav")
-FX_PUNCH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_punch.wav")
-FX_KNIVES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_knives.wav")
-FX_CHECKMATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_checkmate.wav")
-FX_BARRAGE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_barrage.wav")
-FX_BARRAGE2 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_barrage2.wav")
-FX_WRYYY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_wryyy.wav")
-FX_ROLLER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_roller.wav")
-FX_ROLLER_MUDA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_roller_muda.wav")
-FX_FINAL_ORA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_final_ora.wav")
-FX_FINISH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fx_finish.wav")
-PIDATO_FULL_WAV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pidato_full.wav")
+BASE_DIR = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+ITB_SFX_PATH = os.path.join(BASE_DIR, "itb_tante.wav")
+REZA_GILA_SFX = os.path.join(BASE_DIR, "reza_gila.wav")
+REZA_5K_SFX = os.path.join(BASE_DIR, "reza_5k.wav")
+JOTARO_SFX = os.path.join(BASE_DIR, "jotaro_zawarudo.wav")
+DIO_CLASH_SFX = os.path.join(BASE_DIR, "dio_clash.wav")
+DIO_TS_SFX = os.path.join(BASE_DIR, "dio_zawarudo.wav")
+FX_PUNCH = os.path.join(BASE_DIR, "fx_punch.wav")
+FX_KNIVES = os.path.join(BASE_DIR, "fx_knives.wav")
+FX_CHECKMATE = os.path.join(BASE_DIR, "fx_checkmate.wav")
+FX_BARRAGE = os.path.join(BASE_DIR, "fx_barrage.wav")
+FX_BARRAGE2 = os.path.join(BASE_DIR, "fx_barrage2.wav")
+FX_WRYYY = os.path.join(BASE_DIR, "fx_wryyy.wav")
+FX_ROLLER = os.path.join(BASE_DIR, "fx_roller.wav")
+FX_ROLLER_MUDA = os.path.join(BASE_DIR, "fx_roller_muda.wav")
+FX_FINAL_ORA = os.path.join(BASE_DIR, "fx_final_ora.wav")
+FX_FINISH = os.path.join(BASE_DIR, "fx_finish.wav")
+PIDATO_FULL_WAV = os.path.join(BASE_DIR, "pidato_full.wav")
 PIDATO_SUBTITLES = [
     (0.0, "Saudara-saudara..."),
     (3.6, "Utang!"),
@@ -722,11 +723,13 @@ class ClawdDesktop:
         if not picks:
             self.set_bubble(f"Semua {len(ROLE_ORDER)} karakter sudah hadir!", 3.2)
             return
+        frozen = getattr(sys, "frozen", False)
         py = sys.executable
         script = os.path.abspath(__file__)
         for rk in picks:
             try:
-                subprocess.Popen([py, script, "--role", rk], close_fds=True)
+                cmd = [py, "--role", rk] if frozen else [py, script, "--role", rk]
+                subprocess.Popen(cmd, close_fds=True)
             except Exception:
                 pass
 

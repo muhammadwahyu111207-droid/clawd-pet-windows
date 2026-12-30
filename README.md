@@ -1,23 +1,31 @@
+![Clawd Pet Indonesia Banner](./banner.jpg)
+
 # Clawd Pet Indonesia (Windows Desktop)
 
-Hewan peliharaan pixel interaktif untuk Windows Desktop dengan **16 peran unik**, dialog retro pixel, dan efek suara asli.
+An interactive pixel desktop pet app for Windows featuring **16 unique characters**, retro pixel speech bubbles, free 2D roaming, and synced real meme/anime sound effects.
 
-## Daftar Karakter (16 Peran Unik)
-- **Presiden** — pidato full ~26,7 detik dengan podium, bendera Merah-Putih, dan subtitle sinkron.
-- **Mayor Ucup** & **Paspampres** — selalu mengawal di sisi kiri dan kanan Presiden.
-- **Anak ITB**, **ITB Arsi**, & **ITB Hima** — bergerombol dengan almet teal khas ITB, joget bareng **20 detik** saat salah satu diklik.
-- **Reza** & **Ladesh** — selalu berdua, aksi klik lempar galon dan roast 5K.
-- **Jotaro** & **DIO** — lengkap dengan Star Platinum & The World, Time Stop, lempar pisau beku, Road Roller, jarak adu Stand 2 meter, dan pertarungan penuh berdurasi ~47,8 detik tanpa tumpang tindih suara.
-- **Tukang Bakso**, **Clawd Kekar**, **Kurir MBG**, **Barista**, **MC Acara**, dan **Proklamator**.
+## Unique Characters (16 Roles)
+- **Presiden** — full ~26.7s speech with podium, Merah-Putih flag, and synced subtitles.
+- **Mayor Ucup** & **Paspampres** — always escorting and flanking Presiden on the left and right.
+- **Anak ITB**, **ITB Arsi**, & **ITB Hima** — campus trio in dark-teal almet jackets that huddle together and dance in sync for **20 seconds** whenever any of them is clicked.
+- **Reza** & **Ladesh** — inseparable duo with click-only gallon throw and 5K donation roast actions.
+- **Jotaro** & **DIO** — bundled with Star Platinum & The World, featuring Time Stop, frozen silver knives, Road Roller dive slam, 2-meter Stand battle spacing, and a ~47.8s choreographed fight with zero overlapping audio.
+- **Tukang Bakso**, **Clawd Kekar**, **Kurir MBG**, **Barista**, **MC Acara**, and **Proklamator**.
 
-## Fitur Utama
-- Jalan bebas 2D di seluruh layar desktop dengan jarak personal antar karakter.
-- Balon dialog pixel retro + font bitmap 5x5 yang rapi dan selalu pas di atas kepala.
-- Kontrol **Volume Suara (Semua)** bersama dari menu klik kanan.
-- Kunci giliran audio lintas jendela agar efek suara tidak saling menimpa.
-- Tanpa duplikat peran aktif dan tanpa library eksternal (Python 3.12 standar).
+## Key Features
+- Free 2D roaming across the entire desktop with soft edge bounce and personal space between characters.
+- Retro stepped-corner pixel speech bubbles and proportional 5x5 bitmap font.
+- Shared **Volume Suara (Semua)** global volume control from the right-click menu.
+- Cross-window audio turn lock so voice lines and sound effects never overlap.
+- Zero duplicate active roles and zero external dependencies (pure Python 3.12 standard library).
 
-## Cara Menjalankan
-1. Pastikan Python 3.12 sudah terpasang di Windows.
-2. Jalankan `Jalankan-Clawd-Laptop.bat` (atau `pythonw clawd_pet.py`).
-3. Klik kanan karakter untuk menambah peran baru, mengatur volume, atau memulai aksi spesial.
+## How to Run
+1. Make sure **Python 3.12** is installed on Windows.
+2. Double-click `Jalankan-Clawd-Laptop.bat` (or run `pythonw clawd_pet.py`).
+3. Right-click any character to add new roles, adjust shared volume, or trigger special actions.
+4. Click and drag any character to move or gently toss them across your desktop.
+
+## Controls Overview
+- **Left-click** — triggers the character's signature action (dance, gallon throw, Time Stop, etc.).
+- **Drag & drop** — repositions or lightly launches a character.
+- **Right-click** — opens the role menu, volume slider presets (`0%–100%`), size options, and special triggers (**Mulai Pidato!** on Presiden, **Mulai Tarung!** on Jotaro/DIO).

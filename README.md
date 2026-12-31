@@ -6,19 +6,15 @@ An interactive pixel desktop pet for Windows, inspired by Indonesian internet cu
 
 ## Download and installation
 
-### Windows installer (recommended)
+### Windows installer
 
 **[Download Clawd-Setup.exe](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/download/v1.1.0/Clawd-Setup.exe)** — v1.1.0
 
-The standalone Windows installer bundles Clawd and its required runtime. No separate Python installation or ZIP extraction is needed.
+The standalone Windows installer bundles Clawd and its required runtime. No separate Python installation is needed.
 
 1. Download `Clawd-Setup.exe` from the official release.
 2. Open the installer and follow the setup wizard.
 3. Launch Clawd Pet Indonesia from the installed application.
-
-### Portable ZIP (alternative)
-
-The portable `ClawdPetIndonesia-windows.zip` is not currently attached to v1.1.0. Check the [release assets](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/tag/v1.1.0) for availability. The automatically generated source-code ZIP is not the portable Windows build.
 
 Asset redistribution rights are still under review. See [ASSET_LICENSES.md](ASSET_LICENSES.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

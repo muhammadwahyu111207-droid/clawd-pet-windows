@@ -1,0 +1,1003 @@
+{
+  "schema_version": 1,
+  "project": "Clawd Pet Indonesia",
+  "audit_date": "2026-12-31",
+  "scope": "Snapshot lokal source + aset embedded + aset utama promo V13 di workspace terpisah",
+  "asset_policy": "Dokumentasi, bukan izin. HOLD ketika bukti lisensi tidak ditemukan. Tidak ada pengubahan, pemindahan, penyalinan media, atau penghapusan dari source.",
+  "files": [
+    {
+      "path": "__pycache__/clawd_pet.cpython-312.pyc",
+      "bytes": 160910,
+      "sha256": "01e00b0ab0c0277a2e6abc2c3ca06bf1fe5885b66e4348ffcef8d7d186921b71",
+      "type": "pyc",
+      "status": "INTERNAL_BUILD",
+      "source_description": "Bytecode turunan clawd_pet.py; tidak memberikan hak terpisah.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Cache, .gitignore",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "__pycache__/pixel_ui.cpython-312.pyc",
+      "bytes": 11287,
+      "sha256": "cfa0e6642d80a490a08d1ca2654362290ea7b787eed2393ba7213c66d5c956cd",
+      "type": "pyc",
+      "status": "INTERNAL_BUILD",
+      "source_description": "Bytecode turunan pixel_ui.py.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Cache, .gitignore",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": ".github/workflows/build-exe.yml",
+      "bytes": 2766,
+      "sha256": "0cb4dd6e251be6b23e5bc23461e930ecb75db25135ec9fbcd7e6af42d742349c",
+      "type": "yml",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Workflow build proyek; --add-data *.wav saat ini.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Konfigurasi build, tidak dibundel",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 70,
+      "sha256": "d6ec7d676ca165e06e4e6cb67b86c9592cc7d1b724a268514923dd25252eaef1",
+      "type": "gitignore",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Konfigurasi proyek lokal.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Tidak dibundel",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": "animasi_promo/INSTRUKSI_HANDOFF.md",
+      "bytes": 4500,
+      "sha256": "f37bdca5439228155fb1aeeec9b262ebe70e00b5e6dd56ae268d1da2aa38e426",
+      "type": "md",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Dokumentasi produksi berisi URL referensi dan status lama.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Internal, bukan runtime",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": "animasi_promo/preview/promo_preview_sheet.png",
+      "bytes": 130067,
+      "sha256": "c4a9eddb2962d675eade48498befe4b8ade39b0db046f66c2fd97f16e6bbbd9e",
+      "type": "png",
+      "status": "MIXED_REVIEW",
+      "source_description": "Preview adegan dari sprite clawd_pet.py menurut handoff, termasuk karakter rujukan.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Internal, bukan runtime",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "animasi_promo/ref_reel/ref_reel.info.json",
+      "bytes": 35465,
+      "sha256": "876960f3429e150f0d24bafe7cdd3b159d361a1a8a51d24a7f6bfdc1d1ccc4ec",
+      "type": "json",
+      "status": "REFERENCE_ONLY",
+      "source_description": "Metadata Reel pihak ketiga; izin kosong.",
+      "source_url": "https://www.instagram.com/reel/DhabsRUuDQk/?evlk=b2VmdnZvdG12MWRt",
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Internal, bukan runtime",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "animasi_promo/ref_reel/ref_reel.mp4",
+      "bytes": 9375908,
+      "sha256": "80a2c0988883b063f47ec189e5979d6ea6806cad3cf2d7279dfdf98daa41b308",
+      "type": "mp4",
+      "status": "REFERENCE_ONLY",
+      "source_description": "Salinan Reel Video by louisferdinandd; sumber dicatat di metadata, tidak ada izin redistribusi.",
+      "source_url": "https://www.instagram.com/reel/DhabsRUuDQk/?evlk=b2VmdnZvdG12MWRt",
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Internal, bukan runtime",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "animasi_promo/ref_reel/ref_sheet.jpg",
+      "bytes": 233117,
+      "sha256": "8ee4fd3f73d23fd5b808590b12b4fa2b44e3aef2491a1db59d84af9c6bf1e53d",
+      "type": "jpg",
+      "status": "REFERENCE_ONLY",
+      "source_description": "Contact sheet turunan Reel oleh louisferdinandd.",
+      "source_url": "https://www.instagram.com/reel/DhabsRUuDQk/?evlk=b2VmdnZvdG12MWRt",
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Internal, bukan runtime",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "banner.jpg",
+      "bytes": 539542,
+      "sha256": "d93d9263e60cf03623ed8cc2d44e097d0b96dd4e527214cd150d8c12c9a5b29a",
+      "type": "jpg",
+      "status": "BRAND_REVIEW",
+      "source_description": "Banner editorial menurut handoff. Sumber desain/pembuat tidak tercatat pasti; starburst/palet memerlukan review merek.",
+      "source_url": null,
+      "identity_reference_url": "https://www.anthropic.com/legal/trademark-guidelines",
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "README repo; bukan --add-data",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "clawd_icon_preview.png",
+      "bytes": 2310,
+      "sha256": "ecb59db8cdda8e2be5e1736b9e0b84787b572a44ee953334e86e0b70c44c8e5f",
+      "type": "png",
+      "status": "BRAND_REVIEW",
+      "source_description": "Preview ikon lokal hasil generator; disebut .gitignore.",
+      "source_url": null,
+      "identity_reference_url": "https://www.anthropic.com/legal/trademark-guidelines",
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Tidak ada pemanggilan path runtime yang ditemukan",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "clawd_pet.py",
+      "bytes": 135584,
+      "sha256": "1f9e4c4304c2f34ebc6eaf68bc7d73fb66b2994e375e5a3daf6cde4adc5a4a5a",
+      "type": "py",
+      "status": "MIXED_REVIEW",
+      "source_description": "Logika aplikasi, 16 sprite, dialog dan SFX prosedural. Bagian ekspresi karakter rujukan bukan otomatis tercakup lisensi kode.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Dikompilasi dalam EXE; lihat register embedded",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "clawd.ico",
+      "bytes": 3705,
+      "sha256": "3b7b7ceea7990f14b95e0c7a9132232ba2a83c599310154806463dd8c06b85cd",
+      "type": "ico",
+      "status": "BRAND_REVIEW",
+      "source_description": "Aset ikon hasil make_icon.py; hubungan bentuk/nama dengan identitas Claude belum diverifikasi.",
+      "source_url": null,
+      "identity_reference_url": "https://www.anthropic.com/legal/trademark-guidelines",
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Ikon dan --add-data dalam workflow",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "dio_clash.wav",
+      "bytes": 390622,
+      "sha256": "5fd8b920f98a047ffcd028ad2e986df28dfb6893da53d4ba7541638fd06828ef",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Anime JoJo/DIO; klip disebut di README.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:46; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 8.86,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "dio_zawarudo.wav",
+      "bytes": 194784,
+      "sha256": "55c93d4c353af4aa4b30756a343999285553872a2ee368866691ffec0b00bcd0",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Anime JoJo/DIO; tag RIFF dapat memberi petunjuk pengunggah, bukan bukti izin.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:47; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 4.41,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "IART": "TalkingStone",
+          "ICRD": "20150612",
+          "INAM": "ZA WARUDO ! TOKI WO TOMARE !",
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_barrage.wav",
+      "bytes": 94894,
+      "sha256": "6770673d9c8649f30ede8ea32f210850852c96fb8711a77b654c59147fec1518",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Efek kombo tarung Stand; sumber rekaman belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:51; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 2.15,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_barrage2.wav",
+      "bytes": 154428,
+      "sha256": "b17ea1f9d321062f138ef0bdd522c7de1f31345ce7b5b1dabac899119464351e",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Efek kombo tarung Stand; sumber rekaman belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:52; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 3.5,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_checkmate.wav",
+      "bytes": 70638,
+      "sha256": "99a4b6092f661a065f3a4fd2eafdf7955d2a1edb12e123bccb3ae2ec298db9cf",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Efek rangkaian tarung JoJo; sumber rekaman belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:50; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 1.6,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_final_ora.wav",
+      "bytes": 265274,
+      "sha256": "937ffa04d4ee8a1a709f235bdbd7f07e3efc1e0772717ba85d4a5b124e572e55",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Efek/seruan akhir terkait tarung JoJo; sumber rekaman belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:56; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 6.01,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_finish.wav",
+      "bytes": 196324,
+      "sha256": "af7de3280a8070f34f2e1670a415c28e3e31859784c431f5530d15d875492faf",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_GENERIC",
+      "source_description": "Efek penutup generik; dipakai pada battle, asal tidak diketahui.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:57; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 4.45,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_knives.wav",
+      "bytes": 52998,
+      "sha256": "326e05c5c1cc7dfebddfe8dc9ab86f991b12b830f30b8dd191b23b74289b015b",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_GENERIC",
+      "source_description": "Efek pisau generik; asal tidak diketahui.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:49; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 1.2,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_punch.wav",
+      "bytes": 38446,
+      "sha256": "3df17d52098526c2127aac2472ac0f751f36a6c3dab40786242f1eb5737de3af",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_GENERIC",
+      "source_description": "Efek pukulan generik; dipakai juga dalam promo V13.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:48; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 0.87,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_roller_muda.wav",
+      "bytes": 202830,
+      "sha256": "debac40eb5393fb81ab982327a78025e20c6d354a3e686107d34d29b1d56d9f0",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Klip JoJo/DIO yang disebut di README; sumber rekaman belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:55; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 4.6,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_roller.wav",
+      "bytes": 169864,
+      "sha256": "48d88184d9c6342fe851a65160e9c073b1f084d72960e468cd2b22808eb964d7",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_GENERIC",
+      "source_description": "Efek mesin/impact generik; asal tidak diketahui.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:54; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 3.85,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "fx_wryyy.wav",
+      "bytes": 132378,
+      "sha256": "9f67593cbe3592e4fe23a5dc175e704a374e55a91b40b4c011b85964d675b44c",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Efek/seruan terkait DIO; sumber rekaman belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:53; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 3.0,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "itb_tante.wav",
+      "bytes": 882078,
+      "sha256": "d18135e39f9efd5dc9ed9446fa52d0e4656647ec89c3c56e99a80b1b41f5654b",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Meme/joget trio ITB; identitas audio dan pemegang hak rekaman/musik belum diketahui.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:42; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 20.0,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "Jalankan-Clawd-Laptop.bat",
+      "bytes": 107,
+      "sha256": "63b99308062db920308406ebd38cf6f0bb0422541195938460aa0ff3816f85af",
+      "type": "bat",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Launcher relatif proyek.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Source launcher",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": "jotaro_zawarudo.wav",
+      "bytes": 273498,
+      "sha256": "06cf438102d1223f9a3f24c85670e64951e20f94c78204a8a25c958b2b0a2803",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Aksi Jotaro/Time Stop; identitas anime menurut konteks kode.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "clawd_pet.py:45; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 6.2,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "make_icon.py",
+      "bytes": 4027,
+      "sha256": "5d00607b9febd7b975f13f3311eb46dcd4dca9683773a84ec70d2be64e7583ad",
+      "type": "py",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Generator ikon grid; desain ikon juga perlu review identitas.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Alat pembuatan, bukan runtime",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": "pidato_1.wav",
+      "bytes": 256454,
+      "sha256": "111468891bd12e09f53fd82dcbdfc05cd348ad0c611265b76210346794beab46",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Cuplikan pidato lama; perekam, siaran, tanggal dan sumber rekaman belum terverifikasi.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "File lokal; tidak ditemukan referensi langsung oleh kode",
+      "referenced_by_source": false,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 5.81,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "pidato_2.wav",
+      "bytes": 145322,
+      "sha256": "c3c5424c60ab796f111a08c82cc0ee3dc83f6b79b4a21c6761088b804b550617",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Cuplikan pidato lama; perekam, siaran, tanggal dan sumber rekaman belum terverifikasi.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "File lokal; tidak ditemukan referensi langsung oleh kode",
+      "referenced_by_source": false,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 3.29,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "pidato_full.wav",
+      "bytes": 1178740,
+      "sha256": "c823340af8ea628ee45368ffb474b83d2431c6573df60e5ee5ca2847475110ef",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Pidato/montase; sumber rekaman dan hak penyiaran belum terverifikasi.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:58; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 26.73,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "pixel_ui.py",
+      "bytes": 8291,
+      "sha256": "9702df645a30bfe9978a35265f6e4ec62fad1aebbfb60df27d4b6e6b3212e2bd",
+      "type": "py",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "UI bitmap, FONT_5X5 tertanam dalam kode; asal pola perlu konfirmasi.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Dikompilasi sebagai modul aplikasi",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 3167,
+      "sha256": "eb76e90a6b0fcf85385767fcac786b8b324330e40aa8d3ce628b9c3398f9552a",
+      "type": "md",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Dokumentasi proyek; menyatakan adanya SFX meme/anime.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Dokumentasi repo",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    },
+    {
+      "path": "reza_5k.wav",
+      "bytes": 670398,
+      "sha256": "75c6afc69860581b29aee8ac282bc0528ed2700adf6aabb395317710125865c6",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Rekaman meme streamer pada aksi donasi; orang, kanal, pengunggah dan hak rekaman belum terverifikasi.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:44; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 15.2,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "reza_gila.wav",
+      "bytes": 330828,
+      "sha256": "4a49ace0cbcbf83ba7e53e8f9dc16c5fe57d630d13c11155465f605b8453b936",
+      "type": "audio/wav",
+      "status": "UNVERIFIED_THIRD_PARTY",
+      "source_description": "Rekaman meme streamer; orang, kanal, pengunggah dan hak rekaman belum terverifikasi.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "clawd_pet.py:43; local WAV metadata; previous audit",
+      "referenced_by_source": true,
+      "build_behavior": "Workflow wildcard *.wav membundel file ini",
+      "license": "UNKNOWN - no permission evidence",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD",
+      "wav_info": {
+        "duration_seconds": 7.5,
+        "sample_rate": 22050,
+        "channels": 1,
+        "info_tags": {
+          "ISFT": "Lavf63.16.100"
+        }
+      }
+    },
+    {
+      "path": "roadroller_v3.png",
+      "bytes": 2317,
+      "sha256": "33eff8b3d881fdd7d15ff81a7ebb0b7f7c6f6068d4949a293fb6261b4fca2105",
+      "type": "png",
+      "status": "REFERENCE_ONLY",
+      "source_description": "Gambar referensi duel/road roller dengan tema JoJo; disebut .gitignore.",
+      "source_url": null,
+      "identity_reference_url": "https://jojo-portal.com/",
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Tidak ada pemanggilan path runtime yang ditemukan",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "HOLD_OR_EXCLUDE",
+      "wav_info": null
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 1215,
+      "sha256": "9cd865fa6d2846d0c8425592fe2ad18ce736a4b4cec3a3c783324282c6338344",
+      "type": "md",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Catatan status rilis lokal; bukan bukti remote.",
+      "source_url": null,
+      "identity_reference_url": null,
+      "evidence": "Snapshot sumber lokal dan dokumentasi proyek",
+      "referenced_by_source": null,
+      "build_behavior": "Dokumentasi internal",
+      "license": "NOT_CONFIRMED",
+      "redistribution": "NOT_VERIFIED",
+      "public_release_recommendation": "VERIFY_OWNER_AND_LICENSE",
+      "wav_info": null
+    }
+  ],
+  "embedded_assets": [
+    {
+      "name": "Presiden",
+      "role_id": "bos",
+      "locator": "clawd_pet.py:75; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Tokoh/peran publik; desain piksel digambar dalam kode, pemilik desain/rekaman belum dikonfirmasi.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Tukang Bakso",
+      "role_id": "bakso",
+      "locator": "clawd_pet.py:76; draw() dan primitive piksel",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Profesi generik; gerobak dan mangkuk digambar di kode.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Paspampres",
+      "role_id": "bodyguard",
+      "locator": "clawd_pet.py:77; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Institusi/pengawal publik; desain kode, tidak mengklaim afiliasi.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Mayor Ucup",
+      "role_id": "ucup",
+      "locator": "clawd_pet.py:78; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Persona bernama; asal referensi spesifik tidak tersedia.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Clawd Kekar",
+      "role_id": "kekar",
+      "locator": "clawd_pet.py:79; draw() dan primitive piksel",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Variasi maskot berotot; basis maskot tetap perlu konfirmasi.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Kurir MBG",
+      "role_id": "kurir",
+      "locator": "clawd_pet.py:80; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Peran/program publik; objek & desain kode.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Barista",
+      "role_id": "barista",
+      "locator": "clawd_pet.py:81; draw() dan primitive piksel",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Profesi generik dengan properti kode.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "MC Acara",
+      "role_id": "mc",
+      "locator": "clawd_pet.py:82; draw() dan primitive piksel",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Profesi generik dengan properti kode.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Anak ITB",
+      "role_id": "itb",
+      "locator": "clawd_pet.py:83; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Nama institusi, almet dan badge; sumber gambar spesifik tidak ada.",
+      "identity_reference_url": "https://itb.ac.id/unduh"
+    },
+    {
+      "name": "ITB Arsi",
+      "role_id": "itb2",
+      "locator": "clawd_pet.py:84; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Peran kampus; sumber gambar spesifik tidak ada.",
+      "identity_reference_url": "https://itb.ac.id/unduh"
+    },
+    {
+      "name": "ITB Hima",
+      "role_id": "itb3",
+      "locator": "clawd_pet.py:85; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Peran kampus; sumber gambar spesifik tidak ada.",
+      "identity_reference_url": "https://itb.ac.id/unduh"
+    },
+    {
+      "name": "Proklamator",
+      "role_id": "proklamator",
+      "locator": "clawd_pet.py:86; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Persona historis; desain kode, jangan klaim afiliasi.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Reza",
+      "role_id": "reza",
+      "locator": "clawd_pet.py:87; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Persona streamer; rujukan identitas dari nama/konteks, sumber gambar tidak tersedia.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Ladesh",
+      "role_id": "ladesh",
+      "locator": "clawd_pet.py:88; draw() dan primitive piksel",
+      "status": "PERSONA_REVIEW",
+      "source_description": "Persona streamer; sumber gambar/izin tidak tersedia.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Jotaro / Star Platinum",
+      "role_id": "jotaro",
+      "locator": "clawd_pet.py:89; draw() dan primitive piksel",
+      "status": "THIRD_PARTY_EXPRESSION",
+      "source_description": "Identitas karakter anime dan aksi khas; desain dibuat dengan primitive piksel, bukan bukti hak karakter.",
+      "identity_reference_url": "https://jojo-portal.com/"
+    },
+    {
+      "name": "DIO / The World",
+      "role_id": "dio",
+      "locator": "clawd_pet.py:90; draw() dan primitive piksel",
+      "status": "THIRD_PARTY_EXPRESSION",
+      "source_description": "Identitas karakter anime dan aksi khas; desain dibuat dengan primitive piksel, bukan bukti hak karakter.",
+      "identity_reference_url": "https://jojo-portal.com/"
+    },
+    {
+      "name": "SFX prosedural (hop, impact, fanfare, sparkle, tap/pop)",
+      "role_id": null,
+      "locator": "clawd_pet.py:447-505",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Dihasilkan oleh osilator kode; tidak menggunakan file WAV pihak ketiga sebagai input fungsi ini. Kepemilikan kode belum dikonfirmasi.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "FONT_5X5 dan renderer bubble",
+      "role_id": null,
+      "locator": "pixel_ui.py:5 dan render_pixel_bubble",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Pola bitmap tertanam; tidak ditemukan sumber font eksplisit. Verifikasi asal pola.",
+      "identity_reference_url": null
+    },
+    {
+      "name": "Dialog, subtitle, kutipan dan aksi karakter",
+      "role_id": null,
+      "locator": "clawd_pet.py:59-67, 109+ dan sequence aksi",
+      "status": "MIXED_REVIEW",
+      "source_description": "Teks yang ditulis di kode bercampur dengan rujukan tokoh, meme dan dialog anime. Hak ekspresi rujukan harus dinilai terpisah.",
+      "identity_reference_url": "https://jojo-portal.com/"
+    },
+    {
+      "name": "Palet, partikel, properti, gerak dan UI",
+      "role_id": null,
+      "locator": "clawd_pet.py:19-36, 94-104 dan renderer",
+      "status": "MIXED_REVIEW",
+      "source_description": "Mayoritas primitive kode; palet bernama Claude, badge dan properti karakter rujukan perlu review.",
+      "identity_reference_url": "https://www.anthropic.com/legal/trademark-guidelines"
+    }
+  ],
+  "promo_v13_external_scope": [
+    {
+      "path": "clawd-promo/PixelifySans.ttf",
+      "bytes": 79160,
+      "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5",
+      "status": "LICENSE_VERIFIED_FAMILY",
+      "source_description": "Stefie Justprince / The Pixelify Sans Project Authors; catatan renderer menyatakan diunduh dari Google Fonts; SIL OFL 1.1, binary persis belum dicocokkan dengan upstream.",
+      "reference_url": "https://github.com/google/fonts/tree/main/ofl/pixelifysans"
+    },
+    {
+      "path": "clawd-promo/Clawd_Original_Arcade_Score_V11.wav",
+      "bytes": 2116844,
+      "sha256": "06e54e8c78e2c353d1f1d50a732f35feb9a1e5a3de2c13f41865a748a0a458e4",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Generator lokal arcade_score_v11.py, tidak memakai sampel eksternal menurut header generator; hak output proyek perlu konfirmasi.",
+      "reference_url": null
+    },
+    {
+      "path": "clawd-promo/Clawd_Pet_Indonesia_Promo_V13_Review.mp4",
+      "bytes": 995292,
+      "sha256": "8ee1c29bbcd8363b477f853d60224958728f6141e13512a6abc6f6e28ab081a6",
+      "status": "MIXED_REVIEW",
+      "source_description": "Video render V13 memakai sprite proyek, musik procedural V11, efek ripple/UI procedural dan empat WAV sumber proyek yang belum verified.",
+      "reference_url": null
+    },
+    {
+      "path": "clawd-promo/render_promo_v13.py",
+      "bytes": 14505,
+      "sha256": "25006bad1cffe57ced653bbaae527a70f5dd319a26700493602f6223033f595c",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Kode produksi promo; referensi sumber audio dan sprite, bukan izin atas input.",
+      "reference_url": null
+    },
+    {
+      "path": "clawd-promo/arcade_score_v11.py",
+      "bytes": 8119,
+      "sha256": "36ea0e58a7208e54aa770f33d8c92124e04cd3032120c62da53ddce0e626d850",
+      "status": "PROJECT_CANDIDATE",
+      "source_description": "Generator musik procedural promo.",
+      "reference_url": null
+    },
+    {
+      "path": "clawd-promo/render_promo.py",
+      "bytes": 19891,
+      "sha256": "a568ce6bdbc9fe04b7e23db72131805344c9b6dbef3529c3866e7b4639edbfdc",
+      "status": "MIXED_REVIEW",
+      "source_description": "Kode renderer, font Pixelify, GITHUB_PATH dan github_icon; asal path logo belum terverifikasi.",
+      "reference_url": "https://brand.github.com/foundations/logo"
+    }
+  ]
+}

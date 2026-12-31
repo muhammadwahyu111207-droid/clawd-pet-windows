@@ -1,42 +1,48 @@
-![Clawd Pet Indonesia Banner](./banner.jpg)
+# Clawd Pet Indonesia
 
-# Clawd Pet Indonesia (Windows Desktop)
+An interactive pixel desktop pet for Windows, inspired by Indonesian internet culture. Choose from 16 roles, watch them roam your desktop, and discover their unique animations and interactions.
 
-An interactive pixel desktop pet app for Windows featuring **16 unique characters**, retro pixel speech bubbles, free 2D roaming, and synced real meme/anime sound effects.
+![Clawd Pet Indonesia banner](./banner.jpg)
 
-## Quick Download (No Python Required)
-1. Open the [**Releases**](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/latest) page.
-2. Download **`ClawdPetIndonesia-windows.zip`** (and optional `SHA256SUMS.txt` to verify).
-3. Right-click the ZIP → **Extract All**.
-4. Open the extracted folder and double-click **`ClawdPetIndonesia.exe`**.
+## Features
 
-> **Antivirus / SmartScreen note:** Starting in **v1.1.0**, releases use PyInstaller `--onedir --noupx` inside a `.zip` instead of `--onefile` to greatly reduce Windows Defender false positives (such as `Trojan:Win32/Cloxer`). Because the app is unsigned, Windows SmartScreen may still show *"Windows protected your PC"* — click **More info → Run anyway**, or run directly from source with Python 3.12 below.
+- 16 role-based desktop pets with pixel-art costumes, expressions, and speech bubbles.
+- Free 2D roaming, drag-and-drop, size and color customization, and multi-pet interactions.
+- Group dance, podium speech, character-specific activities, and choreographed duels.
+- Shared volume control and coordinated audio playback between pets.
+- Windows portable build and a Python 3.12 source launcher.
 
-## What's New in v1.1.0
-- Switched build from `--onefile` to `--onedir --noupx` (`.zip`) + added `SHA256SUMS.txt` verification.
-- Updated 3 JoJo/DIO audio clips (`dio_clash.wav`, `dio_zawarudo.wav`, `fx_roller_muda.wav`) and synced fight choreography (~50.8s).
-- `Jalankan-Clawd-Laptop.bat` now uses relative paths (`%~dp0`).
+## Installation and release status
 
-## Unique Characters (16 Roles)
-- **Presiden** — full ~26.7s speech with podium, Merah-Putih flag, and synced subtitles.
-- **Mayor Ucup** & **Paspampres** — always escorting and flanking Presiden on the left and right.
-- **Anak ITB**, **ITB Arsi**, & **ITB Hima** — campus trio in dark-teal almet jackets that huddle together and dance in sync for **20 seconds** whenever any of them is clicked.
-- **Reza** & **Ladesh** — inseparable duo with click-only gallon throw and 5K donation roast actions.
-- **Jotaro** & **DIO** — bundled with Star Platinum & The World, featuring Time Stop, frozen silver knives, Road Roller dive slam, 2-meter Stand battle spacing, and a ~50.8s choreographed fight with zero overlapping audio.
-- **Tukang Bakso**, **Clawd Kekar**, **Kurir MBG**, **Barista**, **MC Acara**, and **Proklamator**.
+The existing v1.1.0 Windows release uses a PyInstaller onedir ZIP. See the [release record](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/tag/v1.1.0) for its version and file listing. Asset redistribution rights are still under review; no new binary is being announced by this documentation update.
 
-## Key Features
-- Free 2D roaming across the entire desktop with soft edge bounce and personal space between characters.
-- Retro stepped-corner pixel speech bubbles and proportional 5x5 bitmap font.
-- Shared **Volume Suara (Semua)** global volume control from the right-click menu.
-- Cross-window audio turn lock so voice lines and sound effects never overlap.
-- Zero duplicate active roles and zero external dependencies (pure Python 3.12 standard library).
+The application is unsigned. A checksum verifies that a file matches an expected digest, not that the program is safe or authorized. Review the source, check the checksum against the official release record, and investigate any security warning before executing a downloaded binary. Do not disable antivirus protection.
 
-## Controls Overview
-- **Left-click** — triggers the character's signature action (dance, gallon throw, Time Stop, etc.).
-- **Drag & drop** — repositions or lightly launches a character.
-- **Right-click** — opens the role menu, volume presets (`0%–100%`), size options, and special triggers (**Mulai Pidato!** on Presiden, **Mulai Tarung!** on Jotaro/DIO).
+## Controls
 
-## Run from Source (Optional)
-1. Install **Python 3.12** on Windows.
-2. Double-click `Jalankan-Clawd-Laptop.bat` (or run `pythonw clawd_pet.py`).
+| Input | Action |
+|---|---|
+| Left click | Trigger a pet's signature action |
+| Drag & drop | Reposition or gently launch the pet |
+| Right click | Role, palette, size, volume, spawn, and special-action menu |
+
+## Characters
+
+Presiden, Mayor Ucup, Paspampres, Tukang Bakso, Clawd Kekar, Kurir MBG, Barista, MC Acara, Anak ITB, ITB Arsi, ITB Hima, Proklamator, Reza, Ladesh, Jotaro, and DIO.
+
+## Source development (existing local copy)
+
+The application uses Python 3.12, Tkinter and the Windows standard-library audio APIs. With the local project and its required assets already present, launch `Jalankan-Clawd-Laptop.bat` or `pythonw clawd_pet.py`. This does not provide permission to acquire or redistribute third-party media.
+
+## Licensing and third-party content
+
+Clawd Pet Indonesia is an independent, non-commercial fan project. It is not affiliated with or endorsed by the creators, institutions, public figures or brands referenced by the application.
+
+- Code licensing is a separate decision: [LICENSE_SCOPE.md](LICENSE_SCOPE.md). No open-source license has been granted through this documentation.
+- Per-asset status and source evidence: [ASSET_LICENSES.md](ASSET_LICENSES.md).
+- Machine-readable inventory and hashes: [ASSET_MANIFEST.json](ASSET_MANIFEST.json).
+- Credits, rights-holder context, and third-party notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Some third-party audio, character references and other media have not obtained verified redistribution authorization. Attribution, non-commercial intent, fan-project status and this documentation do not grant permission or eliminate copyright risk. A source listed as unknown has not been independently identified. Do not interpret a public repository as a license to reuse every file.
+
+If you have a source correction or rights-related concern, please use the repository's [Issues](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/issues) or GitHub's official reporting channels. No sensitive personal information is needed in a public issue.

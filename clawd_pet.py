@@ -1103,7 +1103,7 @@ class ClawdDesktop:
             self.menu.add_command(label="Aksi: ORA ORA! (Stand)", command=self.trigger_ora)
         if self.role == "dio":
             self.menu.add_command(label="Mulai Tarung! (vs Jotaro)", command=self.start_battle)
-            self.menu.add_command(label="Aksi: ZA WARUDO! (Stop 6s)", command=self.trigger_timestop)
+            self.menu.add_command(label="Aksi: ZA WARUDO! (Stop 7.6s)", command=self.trigger_timestop)
             self.menu.add_command(label="Aksi: MUDA MUDA! (Stand)", command=self.trigger_ora)
             self.menu.add_command(label="Aksi: Lempar Pisau!", command=self.trigger_knives)
             self.menu.add_command(label="Aksi: ROAD ROLLER!", command=self.trigger_roller)
@@ -1364,7 +1364,7 @@ class ClawdDesktop:
 
     def trigger_ora(self):
         now = time.time()
-        dur = 4.0 if self.role == "dio" else 2.2
+        dur = 4.6 if self.role == "dio" else 2.2
         self.ora_until = now + dur
         self.expr = "angry"
         self.expr_until = max(self.expr_until, now + dur)
@@ -1402,9 +1402,9 @@ class ClawdDesktop:
             self.dir = 1 if self.roller_tx >= self.roller_x0 else -1
         else:
             self.roller_tx = self.x + (1 if self.dir >= 0 else -1) * 180.0
-        self.ora_until = max(self.ora_until, now + 7.8)
+        self.ora_until = max(self.ora_until, now + 8.6)
         self.expr = "angry"
-        self.expr_until = max(self.expr_until, now + 8.0)
+        self.expr_until = max(self.expr_until, now + 8.8)
         self.spawn("spark", 4)
         self.set_bubble("ROAD ROLLER DA!", 3.2)
         if rival:
@@ -1434,8 +1434,8 @@ class ClawdDesktop:
         self.battle_start_t = now
         self.edge = "bottom"
         self.battle_phase = 0
-        self.battle_until = now + 70.0
-        self.ora_until = now + 8.0
+        self.battle_until = now + 72.0
+        self.ora_until = now + 8.9
         self.next_battle_hit = now + 1.4
         self.battle_ts_used = False
         self.barrage_sfx_done = False
@@ -1447,7 +1447,7 @@ class ClawdDesktop:
         self.roller_punch_sfx_done = True
         self.final_ora_sfx_done = False
         self.expr = "angry"
-        self.expr_until = now + 68.0
+        self.expr_until = now + 70.0
         if toward:
             self.dir = toward
         shout = "MUDA MUDA MUDA!" if self.role == "dio" else "ORA ORA ORA!"
@@ -1462,7 +1462,7 @@ class ClawdDesktop:
         if now < self.timestop_until:
             return
         if dur is None:
-            dur = 12.6 if finale else (6.0 if self.role == "dio" else 8.8)
+            dur = 12.6 if finale else (7.6 if self.role == "dio" else 8.8)
         self.timestop_start = now
         self.timestop_until = now + dur
         self.ora_until = 0.0
@@ -1789,7 +1789,7 @@ class ClawdDesktop:
                 if not getattr(self, "roller_sfx_done", True) and now >= audio_busy_until():
                     self.roller_sfx_done = True
                     self.play_wav_file(FX_ROLLER, force=False, lock=True)
-            elif rt < 7.50:
+            elif rt < 8.10:
                 # Phase 3: Stand cleanly on TOP of Road Roller roof crushing directly over Jotaro!
                 self.x = max(min_x, min(max_x, tx))
                 self.hop_off = roller_hop - abs(math.sin((rt - 1.55) * 18.0)) * 7.0
@@ -1798,16 +1798,16 @@ class ClawdDesktop:
                     self.play_wav_file(FX_ROLLER, force=False, lock=True)
                 elif getattr(self, "roller_sfx_done", True) and not getattr(self, "roller_muda_sfx_done", True) and now >= audio_busy_until():
                     self.roller_muda_sfx_done = True
-                    self.set_bubble("MUDA MUDA MUDA!!", 3.6)
+                    self.set_bubble("MUDA MUDA MUDA!!", 4.4)
                     self.play_wav_file(FX_ROLLER_MUDA, force=False, lock=True)
                 elif getattr(self, "roller_muda_sfx_done", True) and not getattr(self, "roller_punch_sfx_done", True) and now >= audio_busy_until():
                     self.roller_punch_sfx_done = True
                     self.play_wav_file(FX_PUNCH, force=False, lock=True)
                 if random.random() < 0.6:
                     self.spawn("spark", 1)
-            elif rt < 8.00:
+            elif rt < 8.60:
                 # Phase 4: Backflip off smoothly to dueling range
-                p = (rt - 7.50) / 0.50
+                p = (rt - 8.10) / 0.50
                 back_x = x0 if abs(x0 - tx) > 120 else tx + (-self.dir) * 185.0
                 self.x = max(min_x, min(max_x, tx + (back_x - tx) * p))
                 self.hop_off = -48.0 * math.sin(p * math.pi)
@@ -1856,7 +1856,7 @@ class ClawdDesktop:
                     self.knife_frozen = True
                     self.knife_release_t = None
                     self.set_bubble("Rasakan pisau ini!", 1.8)
-                if self.role == "dio" and self.battle_phase == 1 and el >= 2.6 and not getattr(self, "checkmate_sfx_done", False) and now >= audio_busy_until():
+                if self.role == "dio" and self.battle_phase == 1 and el >= 4.2 and not getattr(self, "checkmate_sfx_done", False) and now >= audio_busy_until():
                     self.checkmate_sfx_done = True
                     self.set_bubble("CHECKMATE!", 1.6)
                     self.play_wav_file(FX_CHECKMATE, force=False, lock=True)
@@ -1937,10 +1937,10 @@ class ClawdDesktop:
                 else:
                     self.state = "angry"
                 bt = now - self.battle_start_t
-                # Strictly audio-lock-chained acts: DIO stops time ONLY ONCE (6.0s knives), then aerial Road Roller!
-                if self.role == "dio" and self.battle_phase == 0 and bt >= 7.5 and now >= audio_busy_until():
+                # Strictly audio-lock-chained acts: DIO stops time ONLY ONCE (7.6s knives), then aerial Road Roller!
+                if self.role == "dio" and self.battle_phase == 0 and bt >= 8.5 and now >= audio_busy_until():
                     self.battle_phase = 1
-                    self.trigger_timestop(dur=6.0, force_audio=False)
+                    self.trigger_timestop(dur=7.6, force_audio=False)
                 elif self.role == "dio" and self.battle_phase == 2 and not getattr(self, "barrage2_sfx_done", False) and now >= audio_busy_until():
                     self.barrage2_sfx_done = True
                     self.ora_until = max(self.ora_until, now + 3.5)
@@ -2329,7 +2329,7 @@ class ClawdDesktop:
             tw(7.4, 8.9, 9.0, 10.8, tw_dk)
             tw(3.1, 10.0, 4.5, 10.8, tw_green)
             tw(7.5, 10.0, 8.9, 10.8, tw_green)
-            if attacking and not (self.roller_drop is not None and 1.55 <= (now - self.roller_drop) < 7.50):
+            if attacking and not (self.roller_drop is not None and 1.55 <= (now - self.roller_drop) < 8.10):
                 for fi in range(6):
                     phase = (now * 26.0 + fi * 1.4) % 1.0
                     if facing > 0:
@@ -2723,7 +2723,7 @@ class ClawdDesktop:
         # Upgraded iconic JoJo Road Roller! (Appears ONLY from apex rt >= 0.65 onward!)
         if self.roller_drop is not None:
             rt = now - self.roller_drop
-            if 0.65 <= rt < 7.50:
+            if 0.65 <= rt < 8.10:
                 if self.role == "dio":
                     # Always sits cleanly BELOW DIO's feet so he carries/rides it from on top!
                     ry = (oy - floor_oy) / s + 16.0
@@ -2765,7 +2765,7 @@ class ClawdDesktop:
                         px(fx_d + 0.2, fy_d + 1.6, fx_d + 2.2, fy_d + 2.6, "#fff6b3")
                         if phase > 0.72:
                             px(fx_d - 0.8, fy_d + 2.2, fx_d + 3.2, fy_d + 3.0, "#ffffff")
-            elif rt >= 7.50 and self.role != "dio":
+            elif rt >= 8.10 and self.role != "dio":
                 self.roller_drop = None
 
         # Podium + Mic + Merah-Putih flag

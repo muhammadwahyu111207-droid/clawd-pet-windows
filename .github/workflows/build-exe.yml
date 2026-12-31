@@ -27,28 +27,50 @@ jobs:
       - name: Install PyInstaller
         run: pip install pyinstaller
 
-      - name: Build single-file EXE
+      - name: Build folder EXE (onedir, no UPX)
         run: >
-          pyinstaller --onefile --noconsole
+          pyinstaller --onedir --noupx --noconsole
           --name ClawdPetIndonesia
           --icon=clawd.ico
           --add-data "*.wav;."
           --add-data "clawd.ico;."
           clawd_pet.py
 
+      - name: Package ZIP and SHA256
+        shell: pwsh
+        run: |
+          Compress-Archive -Path dist/ClawdPetIndonesia -DestinationPath ClawdPetIndonesia-windows.zip -Force
+          $hash = (Get-FileHash ClawdPetIndonesia-windows.zip -Algorithm SHA256).Hash.ToLower()
+          "$hash  ClawdPetIndonesia-windows.zip" | Out-File -FilePath SHA256SUMS.txt -Encoding ascii
+          $hash
+
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ClawdPetIndonesia-exe
-          path: dist/ClawdPetIndonesia.exe
+          name: ClawdPetIndonesia-windows
+          path: |
+            ClawdPetIndonesia-windows.zip
+            SHA256SUMS.txt
 
       - name: Publish Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: Clawd Pet Indonesia v1.0.0 (Windows EXE)
+          tag_name: v1.1.0
+          name: Clawd Pet Indonesia v1.1.0 (Windows)
           body: |
-            Download `ClawdPetIndonesia.exe` below and double-click to run — **no Python installation required!**
-            All 16 characters and sound effects are bundled inside the single `.exe` file.
+            ### What's New in v1.1.0
+            - **Reduced antivirus false positives:** Switched build from `--onefile` to `--onedir --noupx` (packaged as a `.zip`) because PyInstaller `--onefile` frequently triggers false positives like `Trojan:Win32/Cloxer` in Windows Defender.
+            - **Updated JoJo/DIO audio:** Replaced `dio_clash.wav`, `dio_zawarudo.wav`, and `fx_roller_muda.wav` with updated clips and synced fight timing (~50.8s, zero overlapping audio).
+            - **Portable launcher:** `Jalankan-Clawd-Laptop.bat` now uses relative paths (`%~dp0`).
+            - **Checksum included:** Verify your download using `SHA256SUMS.txt`.
+
+            ### How to Run
+            1. Download **`ClawdPetIndonesia-windows.zip`** below.
+            2. Right-click → **Extract All**.
+            3. Open the folder and double-click **`ClawdPetIndonesia.exe`**.
+
             *(If Windows SmartScreen warns about an unsigned app, click **More info -> Run anyway**.)*
-          files: dist/ClawdPetIndonesia.exe
+            *Prefer running from source? With Python 3.12 installed, run `Jalankan-Clawd-Laptop.bat` — zero PyInstaller false positives.*
+          files: |
+            ClawdPetIndonesia-windows.zip
+            SHA256SUMS.txt

@@ -6,15 +6,23 @@ An interactive pixel desktop pet app for Windows featuring **16 unique character
 
 ## Quick Download (No Python Required)
 1. Open the [**Releases**](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/latest) page.
-2. Download **`ClawdPetIndonesia.exe`**.
-3. Double-click to run! *(If Windows SmartScreen shows "Windows protected your PC" because the app is unsigned, click **More info → Run anyway**.)*
+2. Download **`ClawdPetIndonesia-windows.zip`** (and optional `SHA256SUMS.txt` to verify).
+3. Right-click the ZIP → **Extract All**.
+4. Open the extracted folder and double-click **`ClawdPetIndonesia.exe`**.
+
+> **Antivirus / SmartScreen note:** Starting in **v1.1.0**, releases use PyInstaller `--onedir --noupx` inside a `.zip` instead of `--onefile` to greatly reduce Windows Defender false positives (such as `Trojan:Win32/Cloxer`). Because the app is unsigned, Windows SmartScreen may still show *"Windows protected your PC"* — click **More info → Run anyway**, or run directly from source with Python 3.12 below.
+
+## What's New in v1.1.0
+- Switched build from `--onefile` to `--onedir --noupx` (`.zip`) + added `SHA256SUMS.txt` verification.
+- Updated 3 JoJo/DIO audio clips (`dio_clash.wav`, `dio_zawarudo.wav`, `fx_roller_muda.wav`) and synced fight choreography (~50.8s).
+- `Jalankan-Clawd-Laptop.bat` now uses relative paths (`%~dp0`).
 
 ## Unique Characters (16 Roles)
 - **Presiden** — full ~26.7s speech with podium, Merah-Putih flag, and synced subtitles.
 - **Mayor Ucup** & **Paspampres** — always escorting and flanking Presiden on the left and right.
 - **Anak ITB**, **ITB Arsi**, & **ITB Hima** — campus trio in dark-teal almet jackets that huddle together and dance in sync for **20 seconds** whenever any of them is clicked.
 - **Reza** & **Ladesh** — inseparable duo with click-only gallon throw and 5K donation roast actions.
-- **Jotaro** & **DIO** — bundled with Star Platinum & The World, featuring Time Stop, frozen silver knives, Road Roller dive slam, 2-meter Stand battle spacing, and a ~47.8s choreographed fight with zero overlapping audio.
+- **Jotaro** & **DIO** — bundled with Star Platinum & The World, featuring Time Stop, frozen silver knives, Road Roller dive slam, 2-meter Stand battle spacing, and a ~50.8s choreographed fight with zero overlapping audio.
 - **Tukang Bakso**, **Clawd Kekar**, **Kurir MBG**, **Barista**, **MC Acara**, and **Proklamator**.
 
 ## Key Features

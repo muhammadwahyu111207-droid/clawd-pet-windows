@@ -4,19 +4,33 @@ An interactive pixel desktop pet for Windows, inspired by Indonesian internet cu
 
 ![Clawd Pet Indonesia banner](./banner.jpg)
 
+## Download and installation
+
+### Windows installer (recommended)
+
+**[Download Clawd-Setup.exe](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/download/v1.1.0/Clawd-Setup.exe)** — v1.1.0
+
+The standalone Windows installer bundles Clawd and its required runtime. No separate Python installation or ZIP extraction is needed.
+
+1. Download `Clawd-Setup.exe` from the official release.
+2. Open the installer and follow the setup wizard.
+3. Launch Clawd Pet Indonesia from the installed application.
+
+### Portable ZIP (alternative)
+
+The portable `ClawdPetIndonesia-windows.zip` is not currently attached to v1.1.0. Check the [release assets](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/tag/v1.1.0) for availability. The automatically generated source-code ZIP is not the portable Windows build.
+
+Asset redistribution rights are still under review. See [ASSET_LICENSES.md](ASSET_LICENSES.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The application is unsigned. A checksum verifies that a file matches an expected digest, not that the program is safe or authorized. Review the source, check the checksum against the official release record, and investigate any security warning before executing a downloaded binary. Do not disable antivirus protection.
+
 ## Features
 
 - 16 role-based desktop pets with pixel-art costumes, expressions, and speech bubbles.
 - Free 2D roaming, drag-and-drop, size and color customization, and multi-pet interactions.
 - Group dance, podium speech, character-specific activities, and choreographed duels.
 - Shared volume control and coordinated audio playback between pets.
-- Windows portable build and a Python 3.12 source launcher.
-
-## Installation and release status
-
-The existing v1.1.0 Windows release uses a PyInstaller onedir ZIP. See the [release record](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/releases/tag/v1.1.0) for its version and file listing. Asset redistribution rights are still under review; no new binary is being announced by this documentation update.
-
-The application is unsigned. A checksum verifies that a file matches an expected digest, not that the program is safe or authorized. Review the source, check the checksum against the official release record, and investigate any security warning before executing a downloaded binary. Do not disable antivirus protection.
+- Windows installer and a Python 3.12 source launcher.
 
 ## Controls
 
@@ -42,7 +56,3 @@ Clawd Pet Indonesia is an independent, non-commercial fan project. It is not aff
 - Per-asset status and source evidence: [ASSET_LICENSES.md](ASSET_LICENSES.md).
 - Machine-readable inventory and hashes: [ASSET_MANIFEST.json](ASSET_MANIFEST.json).
 - Credits, rights-holder context, and third-party notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-Some third-party audio, character references and other media have not obtained verified redistribution authorization. Attribution, non-commercial intent, fan-project status and this documentation do not grant permission or eliminate copyright risk. A source listed as unknown has not been independently identified. Do not interpret a public repository as a license to reuse every file.
-
-If you have a source correction or rights-related concern, please use the repository's [Issues](https://github.com/muhammadwahyu111207-droid/clawd-pet-windows/issues) or GitHub's official reporting channels. No sensitive personal information is needed in a public issue.
